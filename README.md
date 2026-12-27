@@ -1,5 +1,8 @@
 # `pq-stark-agg` (v0.2) — Pure-Rust 128-Bit DEEP-STARK / $\mathbb{F}_{p^2}$-FRI Prover & WOTS+ Aggregation
 
+[![CI](https://github.com/frowed4312/pq-stark-agg/actions/workflows/ci.yml/badge.svg)](https://github.com/frowed4312/pq-stark-agg/actions/workflows/ci.yml)
+![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
+
 A zero-dependency, from-scratch Pure-Rust implementation of a **128-bit post-quantum DEEP-STARK/FRI prover** over the **Goldilocks field** ($\mathbb{F}_p, p = 2^{64} - 2^{32} + 1$) and its **quadratic extension $\mathbb{F}_{p^2} = \mathbb{F}_p[u]/(u^2 - 7)$**, aggregating genuine **Winternitz One-Time Signatures (WOTS+)** with fixed public keys and checksum chains.
 
 ## Key Upgrades in v0.2

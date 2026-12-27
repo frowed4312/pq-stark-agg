@@ -1,0 +1,18 @@
+[package]
+name = "pq-stark-agg"
+version = "0.1.0"
+edition = "2021"
+description = "Pure-Rust Post-Quantum STARK/FRI Prover & Hash-Based PQ Signature Aggregation over the Goldilocks Field"
+
+[lib]
+name = "pq_stark_agg"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bench_stark"
+path = "src/bin/bench.rs"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
